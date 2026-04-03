@@ -1,0 +1,4 @@
+void main[] [
+    disp <- "Hello world!".
+    disp <- "\n".
+]
